@@ -1,0 +1,6 @@
+[
+  {"id": "ember_burst", "name": "Ember Burst", "sequence": ["tiger", "hare", "monkey"], "cooldown_s": 3.0, "effect_s": 4.0},
+  {"id": "stone_rampart", "name": "Stone Rampart", "sequence": ["ox", "hare", "tiger"], "cooldown_s": 3.0, "effect_s": 4.5},
+  {"id": "storm_fang", "name": "Storm Fang", "sequence": ["snake", "monkey", "tiger"], "cooldown_s": 3.0, "effect_s": 4.0},
+  {"id": "shadow_clone", "name": "Shadow Clone", "sequence": ["cross"], "cooldown_s": 3.0, "effect_s": 6.0}
+]

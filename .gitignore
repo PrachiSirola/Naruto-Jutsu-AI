@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+node_modules/
+data/samples/
+data/models/*.joblib
+data/models/*.task
+data/history.db
+assets/user-assets/
+frontend/dist/
+data/*.log
+data/tls/
+data/samples_removed/
+frontend/src/assets/logo.png
